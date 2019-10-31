@@ -1,0 +1,13 @@
+SqsSns
+Google-PubSub
+Google-StackDriver
+Google-FireStore
+Azure-Redis-Cache
+ApiWrapper
+Authentication
+Media-Storage
+Cors
+CosmosDB
+LightApi
+ServiceBus
+Swagger-(OpenAPI)
